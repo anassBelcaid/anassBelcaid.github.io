@@ -12,6 +12,13 @@
       https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
     -->
     {% assign extension = include.path | split: '.' | last | downcase %}
+    {% if extension == 'gif' %}
+      {% assign poster_path = img_path | append: '.webp' %}
+      {% assign poster = site.static_files | where: 'path', poster_path | first %}
+      {% if poster %}
+        <source media="(prefers-reduced-motion: reduce)" srcset="{{ poster.path | relative_url }}" type="image/webp">
+      {% endif %}
+    {% endif %}
     {% if site.imagemagick.enabled and extension != 'gif' %}
       <source
         class="responsive-img-srcset"

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <title>Two groups of samples separated by a curved decision boundary</title>
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#7094ac" stroke-opacity=".2"/>
+    </pattern>
+    <radialGradient id="blue" cx=".3" cy=".25" r=".8">
+      <stop stop-color="#a2faff"/><stop offset="1" stop-color="#0494c0"/>
+    </radialGradient>
+    <radialGradient id="orange" cx=".3" cy=".25" r=".8">
+      <stop stop-color="#ffeeb1"/><stop offset="1" stop-color="#f47830"/>
+    </radialGradient>
+    <circle id="dot" r="10" fill="url(#blue)" stroke="#86edf8"/>
+    <rect id="square" x="-9" y="-9" width="18" height="18" rx="4" fill="url(#orange)" stroke="#ffc184"/>
+  </defs>
+  <rect width="480" height="300" fill="#10253b"/>
+  <path d="M0 0H480V41C290 12 315 254 167 161S60 250 0 265Z" fill="#103b55"/>
+  <rect width="480" height="300" fill="url(#grid)"/>
+  <path d="M480 41C290 12 315 254 167 161S60 250 0 265" stroke="white" stroke-width="3" stroke-dasharray="9 6" fill="none"/>
+  <use href="#dot" x="45" y="128"/><use href="#dot" x="84" y="78"/><use href="#dot" x="139" y="54"/>
+  <use href="#dot" x="151" y="106"/><use href="#dot" x="205" y="85"/><use href="#dot" x="246" y="137"/>
+  <use href="#dot" x="264" y="54"/><use href="#dot" x="305" y="94"/><use href="#dot" x="64" y="174"/>
+  <use href="#square" x="118" y="188"/><use href="#square" x="166" y="234"/><use href="#square" x="230" y="250"/>
+  <use href="#square" x="286" y="205"/><use href="#square" x="343" y="243"/><use href="#square" x="367" y="167"/>
+  <use href="#square" x="395" y="108"/><use href="#square" x="432" y="202"/><use href="#square" x="402" y="251"/>
+</svg>
