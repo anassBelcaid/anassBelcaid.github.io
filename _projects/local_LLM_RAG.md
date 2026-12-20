@@ -1,10 +1,11 @@
 ---
-layout: page
+layout: research-project
 title: Adaptive Learning with a Local LLM + RAG
-description: Privacy-first personalized education using local AI and Retrieval-Augmented Generation.
+description: A local language model retrieves course material and adapts practice to student progress.
 img: assets/img/publication_preview/ragIA.png
-importance: 1
-category: research
+importance: 2
+category: university
+year: 2025
 related_publications: true
 mermaid:
   enabled: true

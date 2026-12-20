@@ -16,33 +16,46 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
+I’m an Associate Professor of Artificial Intelligence at the National School of Applied Sciences (ENSA) in Tétouan, part of Abdelmalek Essaâdi University, Morocco. Previously, I was a Full Professor at the School of Artificial Intelligence at Euromed University of Fez.
 
-
-I'm  an Associate Professor of Artificial Intelligence at the `National School of Applied Sciences in Tetouan`, within the Department of Artificial Intelligence and Digitalization. Before joining the National School of Applied Sciences, I held the position of Full Professor at `Euromed University` in the School of Artificial Intelligence.
+I develop algorithms to detect change points in noisy signals and study how robots learn sequences of actions. My work combines mathematical modeling, optimization and machine learning. I also co-supervise [industrial doctoral research]({{ '/projects/#doctoral-research' | relative_url }}) on automotive quality and reliability.
 
 ## University habilitation
 
-In 2026, I successfully defended my university habilitation in Artificial Intelligence at Abdelmalek Essaâdi University in Tétouan. My defense was titled *Scalable Algorithms for Sequential Data: Unsupervised Segmentation and Generative Language Applications*.
+In 2026, I successfully defended *Scalable Algorithms for Sequential Data: Unsupervised Segmentation and Generative Language Applications* for my habilitation in Artificial Intelligence at Abdelmalek Essaâdi University.
 
 {% if jekyll.environment == "development" %}
-<p>
-  <a class="btn btn-primary btn-sm mb-2" href="{{ '/habilitation/' | relative_url }}">Defense presentation</a>
-</p>
+<p><a href="{{ '/habilitation/' | relative_url }}">View the defense presentation →</a></p>
 {% endif %}
 
-## Research
+<section class="research-focus" aria-labelledby="research">
+  <h2 id="research">Research directions</h2>
+  <p>My <a href="{{ '/publications/' | relative_url }}">published work</a> on signal reconstruction and machine learning has led me to four questions I’d like to explore next.</p>
+  <div class="research-grid">
+    <article>
+      <img src="{{ '/assets/img/research/diffusion.webp' | relative_url }}" alt="">
+      <h3>Time series segmentation</h3>
+      <p>Can diffusion models help distinguish a genuine change in a signal from a brief burst of noise?</p>
+    </article>
+    <article>
+      <img src="{{ '/assets/img/research/city.webp' | relative_url }}" alt="">
+      <h3>Urban infrastructure</h3>
+      <p>Can a graph neural network use connections between pipes to predict how a disruption spreads through a water network?</p>
+    </article>
+    <article>
+      <img src="{{ '/assets/img/research/robotics.webp' | relative_url }}" alt="" loading="lazy">
+      <h3>Robotics and reinforcement learning</h3>
+      <p>How can a robot combine skills it has already learned, such as grasping and placing, to complete a longer task?</p>
+    </article>
+    <article>
+      <img src="{{ '/assets/img/research/finetuning.webp' | relative_url }}" alt="" loading="lazy">
+      <h3>Small language models</h3>
+      <p>How much accuracy can a small, locally deployed model retain when we fine-tune it for one specific task?</p>
+    </article>
+  </div>
+  <a href="{{ '/projects/' | relative_url }}">Explore research projects →</a>
+</section>
 
-My current research focuses on two main areas:
+## PhD opportunities
 
-1. **Time Series Segmentation:** I try explore to innovative techniques for analyzing and segmenting time series data, which is crucial for various applications such as predictive maintenance, financial forecasting, and healthcare monitoring.
-
-2. **Reinforcement Learning:** In the realm of reinforcement learning, I'm  dedicated to addressing several open problems, including:
-   - **Exploration vs. Exploitation Dilemma:** Developing algorithms that can effectively balance exploration and exploitation to improve learning efficiency.
-   - **Scalability:** Enhancing the scalability of reinforcement learning methods to handle large-scale, real-world environments.
-   - **Safety and Robustness:** Ensuring that reinforcement learning systems can operate safely and reliably in dynamic and uncertain settings.
-   - **Multi-Agent Systems:** Advancing the understanding and implementation of reinforcement learning in environments with multiple interacting agents, aiming to foster cooperation and competition.
-
-## Projects
-
-I'm searching for enthusiastic PhD students who are eager to take on the challenge and adventure of tackling hard Machine Learning problems. If you're interested, please visit the page of available [projects](/projects/) or send me a **research proposal**.
-
+I welcome inquiries from prospective PhD students interested in these questions. [Email me](mailto:{{ site.email }}) with your CV and a short proposal describing the problem you want to tackle and how you would approach it.
