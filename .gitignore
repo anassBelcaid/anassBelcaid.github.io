@@ -16,3 +16,6 @@ Gemfile.lock
 
 
 
+
+# Local Reveal.js defense preview
+/habilitation/

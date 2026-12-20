@@ -20,6 +20,16 @@ social: true # includes social icons at the bottom of the page
 
 I'm  an Associate Professor of Artificial Intelligence at the `National School of Applied Sciences in Tetouan`, within the Department of Artificial Intelligence and Digitalization. Before joining the National School of Applied Sciences, I held the position of Full Professor at `Euromed University` in the School of Artificial Intelligence.
 
+## University habilitation
+
+In 2026, I successfully defended my university habilitation in Artificial Intelligence at Abdelmalek Essaâdi University in Tétouan. My defense was titled *Scalable Algorithms for Sequential Data: Unsupervised Segmentation and Generative Language Applications*.
+
+{% if jekyll.environment == "development" %}
+<p>
+  <a class="btn btn-primary btn-sm mb-2" href="{{ '/habilitation/' | relative_url }}">Defense presentation</a>
+</p>
+{% endif %}
+
 ## Research
 
 My current research focuses on two main areas:
